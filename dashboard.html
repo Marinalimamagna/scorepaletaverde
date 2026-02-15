@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard — EuroTrust Capital</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><div class="logo"></div><div><strong>EuroTrust Capital</strong><span>Dashboard</span></div></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="product.html">Produto</a>
+        <a href="pricing.html">Planos</a>
+        <a href="contact.html">Contato</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn" href="index.html">Voltar</a>
+        <button class="icon-btn hamburger" data-burger>☰</button>
+      </div>
+    </div>
+    <div class="container" data-mobile data-open="false" style="max-height:0px; overflow:hidden; transition:max-height .25s ease;">
+      <div style="padding: 10px 0 16px; display:grid; gap:10px;">
+        <a class="btn" href="index.html">Home</a>
+        <a class="btn" href="product.html">Produto</a>
+        <a class="btn" href="pricing.html">Planos</a>
+        <a class="btn" href="contact.html">Contato</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="dash">
+    <div class="container dash-grid">
+      <aside class="sidebar">
+        <strong>Menu</strong>
+        <div class="small" style="margin-top:6px;">Visão geral (demo)</div>
+
+        <div class="side-links">
+          <a class="active" href="#">Visão geral</a>
+          <a href="#">Relatórios</a>
+          <a href="#">Carteiras</a>
+          <a href="#">Risco</a>
+          <a href="#">Configurações</a>
+        </div>
+
+        <div class="card" style="margin-top:14px;">
+          <div class="card-pad">
+            <div class="small">Status do sistema</div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:10px;">
+              <strong>Uptime</strong>
+              <span class="tag ok">99.9%</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:10px;">
+              <strong>Compliance</strong>
+              <span class="tag ok">OK</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:10px;">
+              <strong>Alertas</strong>
+              <span class="tag">2</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <section>
+        <div class="card">
+          <div class="card-pad">
+            <div class="card-title">
+              <strong>Visão geral</strong>
+              <span class="small">Últimos 30 dias</span>
+            </div>
+
+            <div class="kpi-grid">
+              <div class="kpi"><strong>€ 845.000</strong><span>Volume</span></div>
+              <div class="kpi"><strong>+ 2.8%</strong><span>Retorno</span></div>
+              <div class="kpi"><strong>Baixo</strong><span>Risco</span></div>
+              <div class="kpi"><strong>14</strong><span>Relatórios</span></div>
+            </div>
+          </div>
+
+          <div class="chart">
+            <div class="spark">
+              <svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0,34 C10,32 18,28 30,25 C44,21 56,28 66,18 C78,8 88,13 100,6"
+                      fill="none" stroke="rgba(198,167,94,.95)" stroke-width="2.6"/>
+                <path d="M0,34 C10,32 18,28 30,25 C44,21 56,28 66,18 C78,8 88,13 100,6 L100,40 L0,40 Z"
+                      fill="rgba(198,167,94,.14)" />
+              </svg>
+            </div>
+            <div class="legend">
+              <span class="pill">Volatilidade: <b>Controlada</b></span>
+              <span class="pill">Performance: <b>Estável</b></span>
+              <span class="pill">Ações: <b>2 alertas</b></span>
+            </div>
+          </div>
+        </div>
+
+        <div style="height:14px"></div>
+
+        <div class="card card-pad">
+          <div class="card-title">
+            <strong>Transações recentes</strong>
+            <span class="small">demo</span>
+          </div>
+
+          <table class="table" aria-label="Transações recentes">
+            <thead>
+              <tr>
+                <th>Data</th>
+                <th>Ativo</th>
+                <th>Tipo</th>
+                <th>Status</th>
+                <th>Valor</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>12/02</td>
+                <td>ETF Europe</td>
+                <td>Compra</td>
+                <td><span class="tag ok">Concluída</span></td>
+                <td>€ 12.500</td>
+              </tr>
+              <tr>
+                <td>10/02</td>
+                <td>Bond AAA</td>
+                <td>Compra</td>
+                <td><span class="tag ok">Concluída</span></td>
+                <td>€ 8.000</td>
+              </tr>
+              <tr>
+                <td>08/02</td>
+                <td>Tech Index</td>
+                <td>Venda</td>
+                <td><span class="tag">Pendente</span></td>
+                <td>€ 4.200</td>
+              </tr>
+              <tr>
+                <td>05/02</td>
+                <td>Crypto Basket</td>
+                <td>Alerta</td>
+                <td><span class="tag bad">Risco</span></td>
+                <td>—</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
+            <a class="btn" href="index.html">Ver Landing</a>
+            <a class="btn btn-primary" href="contact.html">Solicitar implementação</a>
+          </div>
+        </div>
+
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container"><div class="copy small">© <span id="year"></span> EuroTrust Capital — Demo UI</div></div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

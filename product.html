@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Produto — EuroTrust Capital</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><div class="logo"></div><div><strong>EuroTrust Capital</strong><span>Produto</span></div></a>
+      <nav class="nav-links">
+        <a href="index.html#features">Recursos</a>
+        <a href="index.html#solutions">Soluções</a>
+        <a href="pricing.html">Planos</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="contact.html">Contato</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-primary" href="contact.html">Agendar demo</a>
+        <button class="icon-btn hamburger" data-burger>☰</button>
+      </div>
+    </div>
+    <div class="container" data-mobile data-open="false" style="max-height:0px; overflow:hidden; transition:max-height .25s ease;">
+      <div style="padding: 10px 0 16px; display:grid; gap:10px;">
+        <a class="btn" href="index.html#features">Recursos</a>
+        <a class="btn" href="index.html#solutions">Soluções</a>
+        <a class="btn" href="pricing.html">Planos</a>
+        <a class="btn" href="dashboard.html">Dashboard</a>
+        <a class="btn" href="contact.html">Contato</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <span class="badge"><i></i> Produto</span>
+      <h1 class="h1" style="margin-top:14px;">Dashboard e relatórios com leitura rápida.</h1>
+      <p class="lead">Componentes prontos para apresentar valor do produto, sem depender de backend.</p>
+
+      <div class="grid-3" style="margin-top:16px;">
+        <div class="feature">
+          <div class="ficon">🧾</div>
+          <h3>Relatórios</h3>
+          <p>Blocos com KPIs, histórico e tabelas para uma leitura executiva.</p>
+        </div>
+        <div class="feature">
+          <div class="ficon">🔒</div>
+          <h3>Camada de segurança</h3>
+          <p>Mensagens e layout pensados para credibilidade e compliance.</p>
+        </div>
+        <div class="feature">
+          <div class="ficon">⚡</div>
+          <h3>Performance</h3>
+          <p>Layout leve, responsivo e pronto para hand-off com dev.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:18px;" class="card">
+        <div class="card-pad">
+          <div class="card-title">
+            <strong>Preview</strong>
+            <span class="small">mock</span>
+          </div>
+          <div class="spark">
+            <svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0,30 C18,32 25,22 40,24 C58,26 62,16 74,14 C88,12 92,10 100,7"
+                    fill="none" stroke="rgba(198,167,94,.95)" stroke-width="2.6"/>
+            </svg>
+          </div>
+          <div class="legend">
+            <span class="pill">KPIs: <b>Sim</b></span>
+            <span class="pill">Tabelas: <b>Sim</b></span>
+            <span class="pill">Cards: <b>Sim</b></span>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:16px;">
+        <a class="btn btn-primary" href="dashboard.html">Abrir Dashboard</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container"><div class="copy small">© <span id="year"></span> EuroTrust Capital — Demo UI</div></div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

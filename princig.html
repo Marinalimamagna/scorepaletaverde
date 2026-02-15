@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Planos — EuroTrust Capital</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><div class="logo"></div><div><strong>EuroTrust Capital</strong><span>Planos</span></div></a>
+      <nav class="nav-links">
+        <a href="index.html#features">Recursos</a>
+        <a href="product.html">Produto</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="contact.html">Contato</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-primary" href="contact.html">Agendar demo</a>
+        <button class="icon-btn hamburger" data-burger>☰</button>
+      </div>
+    </div>
+    <div class="container" data-mobile data-open="false" style="max-height:0px; overflow:hidden; transition:max-height .25s ease;">
+      <div style="padding: 10px 0 16px; display:grid; gap:10px;">
+        <a class="btn" href="index.html#features">Recursos</a>
+        <a class="btn" href="product.html">Produto</a>
+        <a class="btn" href="dashboard.html">Dashboard</a>
+        <a class="btn" href="contact.html">Contato</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <span class="badge"><i></i> Planos</span>
+      <h1 class="h1" style="margin-top:14px;">Opções para diferentes fases do produto.</h1>
+      <p class="lead">Ajuste valores e itens conforme o seu contrato.</p>
+
+      <div class="pricing" style="margin-top:16px;">
+        <div class="price-card">
+          <strong>Essencial</strong>
+          <div class="price">R$ ____</div>
+          <div class="small">Base visual</div>
+          <hr class="sep">
+          <div class="small">• Landing page</div>
+          <div class="small">• Seções institucionais</div>
+          <div class="small">• Componentes UI</div>
+          <div style="margin-top:14px;"><a class="btn" href="contact.html">Fechar</a></div>
+        </div>
+
+        <div class="price-card featured">
+          <strong>Profissional</strong>
+          <div class="price">R$ ____</div>
+          <div class="small">Mais completo</div>
+          <hr class="sep">
+          <div class="small">• Tudo do Essencial</div>
+          <div class="small">• Dashboard mock</div>
+          <div class="small">• Páginas extras</div>
+          <div style="margin-top:14px;"><a class="btn btn-primary" href="contact.html">Agendar</a></div>
+        </div>
+
+        <div class="price-card">
+          <strong>Enterprise</strong>
+          <div class="price">Sob consulta</div>
+          <div class="small">Custom</div>
+          <hr class="sep">
+          <div class="small">• Design system completo</div>
+          <div class="small">• Componentes adicionais</div>
+          <div class="small">• Hand-off + documentação</div>
+          <div style="margin-top:14px;"><a class="btn" href="contact.html">Conversar</a></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container"><div class="copy small">© <span id="year"></span> EuroTrust Capital — Demo UI</div></div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
